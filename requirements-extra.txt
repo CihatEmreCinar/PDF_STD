@@ -1,0 +1,13 @@
+# Optional conversion libraries and their licensing notes are listed here.
+pikepdf>=10.18.3
+# OCRmyPDF is MPL-2.0; its Ghostscript runtime has separate AGPL/commercial terms.
+ocrmypdf>=17.14.2
+pyHanko
+# pdf2docx is MIT, but its PyMuPDF dependency is AGPL/commercially licensed.
+pdf2docx>=0.5.13
+pdfplumber>=0.11.11
+openpyxl>=3.1.5
+python-pptx>=1.0.2
+# img2pdf is LGPL-3.0 and remains optional.
+img2pdf>=0.6.3
+docx2pdf>=0.1.8
